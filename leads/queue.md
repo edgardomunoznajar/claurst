@@ -286,3 +286,17 @@ Captured by `scripts/lead_oneshot.py`. One-shot snapshots, deduped via `seen.jso
   - q: `/machine-learning-jobs/in-All-Australia`
   - Listed one day ago Staff Machine Learning Engineer - Product Insight Enablement (AU remote) at Canva This is a Full time job Sydney NSW(Remote) As a Staff Machine Learning Engineer, you’ll bring deep technical expertise to design and scale AI/machine learning systems that power p
 
+## 2026-12-20T23-34-50  (3 new — 0 gov, 3 other)
+
+### Private sector
+
+- **[apsjobs]** · [Data Engineering Team Lead](https://www.apsjobs.gov.au/s/job-details?title=data-engineering-team-lead&Id=a05OY00000SN7WvYAL)
+  - q: `artificial intelligence, machine learning, AI engineer, data scientist`
+  - Australian Digital Health Agency Data Engineering Team Lead $124,583 to $142,089 Opportunity Type Full-Time, Ongoing;Non-Ongoing APS Classification Executive Level 1 Location Brisbane QLD, Canberra ACT, Sydney NSW Closing Date 05/01/2027
+- **[apsjobs]** · [Specialist or Senior Specialist - Data Scientist and Engineer](https://www.apsjobs.gov.au/s/job-details?title=specialist-or-senior-specialist-data-scientist-and-engineer&Id=a05OY00000SNZcrYAH)
+  - q: `artificial intelligence, machine learning, AI engineer, data scientist`
+  - Civil Aviation Safety Authority Specialist or Senior Specialist - Data Scientist and Engineer $124,924 to $176,337 Opportunity Type Full-Time, Ongoing APS Classification Location Adelaide SA, Brisbane QLD, Cairns QLD, Canberra ACT, Darwin NT, Melbourne VIC, Perth WA, Sydney NSW C
+- **[apsjobs]** · [Specialist or Senior Specialist - Data Scientist and Engineer - Affirmative Measures - Aboriginal and/or Torres Strait Islander and/or Disability](https://www.apsjobs.gov.au/s/job-details?title=specialist-or-senior-specialist-data-scientist-and-engineer-affirmative-measures-aboriginal-and-or-torres-strait-islander-and-or-disability&Id=a05OY00000SNaFZYA1)
+  - q: `artificial intelligence, machine learning, AI engineer, data scientist`
+  - Civil Aviation Safety Authority Specialist or Senior Specialist - Data Scientist and Engineer - Affirmative Measures - Aboriginal and/or Torres Strait Islander and/or Disability $124,924 to $176,337 Opportunity Type Full-Time, Ongoing APS Classification Location Adelaide SA, Bris
+
